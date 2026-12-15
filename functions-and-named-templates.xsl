@@ -585,21 +585,11 @@
                  <xsl:when test="$repository-code eq 'beinecke'">
                      <fo:block xsl:use-attribute-sets="paragraph">
                          <xsl:text>To request items from this collection for use in the 
-            Beinecke Library reading room, please use the request links in the 
-            HTML version of this finding aid, available at </xsl:text>
+            Beinecke Library reading room or to order reproductions from this collection,
+            please use the request links in the HTML version of this finding aid, available at </xsl:text>
                          <fo:wrapper xsl:use-attribute-sets="ref">
                              <fo:basic-link external-destination="url({$handle-link})">
                                  <xsl:value-of select="$handle-link"/>
-                             </fo:basic-link>
-                         </fo:wrapper>
-                         <xsl:text>.</xsl:text>
-                     </fo:block>
-                     <fo:block xsl:use-attribute-sets="paragraph">
-                         <xsl:text>To order reproductions from this collection, please 
-            send an email with the call number, box number(s), and folder number(s) to  </xsl:text>
-                         <fo:wrapper xsl:use-attribute-sets="ref">
-                             <fo:basic-link external-destination="'mailto:beinecke.images@yale.edu'">
-                                 <xsl:text>beinecke.images@yale.edu</xsl:text>
                              </fo:basic-link>
                          </fo:wrapper>
                          <xsl:text>.</xsl:text>
